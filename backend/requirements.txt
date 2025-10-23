@@ -1,0 +1,24 @@
+# Core web framework (pure Python - no compilation needed)
+flask==2.3.3
+flask-cors==4.0.0
+flask-jwt-extended==4.5.3
+werkzeug==2.3.7
+
+# Database and security
+pymongo==4.5.0
+bcrypt==4.0.1
+pyjwt==2.8.0
+
+# Scientific packages with pre-built wheels for Windows
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.2.2
+matplotlib==3.7.1
+seaborn==0.12.2
+joblib==1.3.2
+
+# Utilities
+python-dotenv==1.0.0
+click==8.1.7
+
+# XGBoost - we'll install this separately with a pre-built wheel

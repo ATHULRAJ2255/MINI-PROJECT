@@ -1,0 +1,267 @@
+.history-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.history-header {
+  text-align: center;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.history-header h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.history-header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.empty-state h3 {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.empty-state p {
+  color: #888;
+  font-size: 1.1rem;
+}
+
+.predictions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.prediction-item {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.prediction-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.prediction-header {
+  margin-bottom: 15px;
+  padding: 0 25px;
+  padding-top: 20px;
+}
+
+.prediction-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.prediction-date {
+  color: #666;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.risk-badge {
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.prediction-content {
+  padding: 0 25px 25px 25px;
+}
+
+.prediction-result {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.result-summary {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.result-label {
+  font-weight: 600;
+  color: #555;
+  font-size: 1rem;
+}
+
+.result-critical {
+  color: #dc3545;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.result-normal {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.probability {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.probability-label {
+  color: #666;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.probability-value {
+  color: #667eea;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* CKD Status Styles */
+.ckd-info {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  flex-wrap: wrap;
+}
+
+.ckd-status-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ckd-label {
+  font-weight: 600;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.ckd-detected {
+  color: #dc3545;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.ckd-normal {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.ckd-stage {
+  background: #ffc107;
+  color: #856404;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+/* Patient Data Styles */
+.patient-data h4 {
+  color: #333;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #667eea;
+  font-size: 1.1rem;
+}
+
+.data-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 12px;
+}
+
+.data-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.data-item:last-child {
+  border-bottom: none;
+}
+
+.data-item label {
+  font-weight: 600;
+  color: #555;
+  min-width: 120px;
+}
+
+.data-item span {
+  color: #333;
+  font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .history-header h2 {
+    font-size: 1.8rem;
+  }
+  
+  .prediction-meta {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  
+  .prediction-result {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .data-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .data-item {
+    flex-direction: column;
+    gap: 5px;
+    align-items: flex-start;
+  }
+  
+  .data-item label {
+    min-width: auto;
+  }
+  
+  .ckd-info {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .ckd-status-item {
+    justify-content: space-between;
+    width: 100%;
+  }
+  
+  .prediction-header,
+  .prediction-content {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
